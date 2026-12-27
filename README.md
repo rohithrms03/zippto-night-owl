@@ -1,2 +1,14 @@
-# zippto-night-owl
-Are late-night orders profitable? Analysis of Zippto's 10-minute grocery delivery using SQL, Python and Streamlit: data cleaning, unit economics, A/B test readout, demand forecast and an interactive dashboard.
+# Zippto Night Owl
+- `report.pdf`: CFO memo (page 1), data quality, unit economics, experiment, AI judgment
+- `answers.md`: 12 answers with queries
+- ``: cleaning and questions (DuckDB)
+- `app.py`: Streamlit dashboard
+
+Run: `pip install -r requirements.txt && python run.py && python report.py && streamlit run app.py`
+
+## Links
+- Live dashboard: (add after deploying)
+- Report: report.pdf
+- Answers: answers.md
+
+Demo login: demo@zippto.com / nightowl123
