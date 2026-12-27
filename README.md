@@ -7,7 +7,7 @@
 Run: `pip install -r requirements.txt && python run.py && python report.py && streamlit run app.py`
 
 ## Links
-- Live dashboard: (add after deploying)
+- Live dashboard: https://zippto-nightowl-analytics-03.streamlit.app
 - Report: report.pdf
 - Answers: answers.md
 
